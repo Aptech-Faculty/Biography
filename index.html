@@ -1,0 +1,1335 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marie Curie — Beyond the Elements | Scientific Biography</title>
+  <meta name="description" content="Marie Curie — Beyond the Elements: An editorial scientific biography exploring the life, struggles, discoveries of polonium and radium, two Nobel Prizes, publications, and enduring legacy of Marie Skłodowska Curie.">
+
+  <!-- Google Fonts: Editorial Serif & Clean Modern Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 for crisp UI icons (with inline SVG fallbacks in key controls) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- Modular Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Progressive enhancement flag before paint -->
+  <script>
+    document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/, 'js');
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- =========================================================
+       A. STICKY NAVIGATION BAR & VISITOR COUNTER
+       ========================================================= -->
+  <header class="site-header" id="site-header" role="banner">
+    <div class="container nav-container">
+      <div class="brand-cluster">
+        <a href="#home" class="brand-link" aria-label="Marie Curie — Beyond the Elements Home">
+          <span class="mc-monogram" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="40" height="40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="21" stroke="#C5A46D" stroke-width="1.5"/>
+              <ellipse cx="24" cy="24" rx="18" ry="7.5" transform="rotate(-30 24 24)" stroke="#287C80" stroke-width="1" stroke-opacity="0.75"/>
+              <ellipse cx="24" cy="24" rx="18" ry="7.5" transform="rotate(30 24 24)" stroke="#287C80" stroke-width="1" stroke-opacity="0.75"/>
+              <text x="24" y="28.5" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-size="15" font-weight="700" fill="#F5F0E7" letter-spacing="1">MC</text>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-title">Marie Curie</span>
+            <span class="brand-subtitle">Beyond the Elements</span>
+          </span>
+        </a>
+
+        <!-- Visitor Counter beside logo / top-right on desktop -->
+        <div class="visitor-badge" id="visitor-badge" title="Browser-local visit counter (localStorage demonstration)">
+          <i class="fa-solid fa-users" aria-hidden="true"></i>
+          <span class="visitor-label">Visits:</span>
+          <span class="visitor-count" id="visitor-count" aria-live="polite">—</span>
+        </div>
+      </div>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-controls="primary-navigation"
+        aria-expanded="false"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-navigation" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link is-active" data-section="home">Home</a></li>
+          <li><a href="#biography" class="nav-link" data-section="biography">Biography</a></li>
+          <li><a href="#research" class="nav-link" data-section="research">Research</a></li>
+          <li><a href="#career" class="nav-link" data-section="career">Career</a></li>
+          <li><a href="#awards" class="nav-link" data-section="awards">Awards</a></li>
+          <li><a href="#publications" class="nav-link" data-section="publications">Publications</a></li>
+          <li><a href="#gallery" class="nav-link" data-section="gallery">Gallery</a></li>
+          <li><a href="#references" class="nav-link" data-section="references">References</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         B. HERO SECTION
+         ========================================================= -->
+    <section id="home" class="hero-section" aria-labelledby="hero-title">
+      <canvas id="atomic-canvas" class="atomic-canvas" aria-hidden="true"></canvas>
+      <div class="hero-orbital-accent" aria-hidden="true">
+        <svg viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="210" cy="210" r="195" stroke="#C5A46D" stroke-opacity="0.18" stroke-dasharray="4 6"/>
+          <ellipse cx="210" cy="210" rx="190" ry="68" transform="rotate(-24 210 210)" stroke="#287C80" stroke-opacity="0.28"/>
+          <ellipse cx="210" cy="210" rx="190" ry="68" transform="rotate(36 210 210)" stroke="#C5A46D" stroke-opacity="0.24"/>
+          <ellipse cx="210" cy="210" rx="190" ry="68" transform="rotate(90 210 210)" stroke="#287C80" stroke-opacity="0.16"/>
+          <circle cx="210" cy="210" r="8" fill="#C5A46D" fill-opacity="0.45"/>
+        </svg>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content fade-element is-visible">
+          <div class="eyebrow-tag">
+            <span class="tag-rule" aria-hidden="true"></span>
+            <span>Archival Scientific Monograph &middot; 1867&ndash;1934</span>
+          </div>
+          <h1 id="hero-title" class="hero-title">Marie Curie</h1>
+          <p class="hero-subtitle">The Woman Who Changed the World of Science</p>
+          <p class="hero-tagline"><em>Marie Curie &mdash; Beyond the Elements: A Life That Changed the World of Science.</em></p>
+          <p class="hero-intro">
+            Born Maria Skłodowska in Warsaw and educated at the Sorbonne in Paris, Marie Curie unlocked the invisible energy of the atom. Through relentless experimentation alongside Pierre Curie, she coined the term <em>radioactivity</em>, discovered polonium and radium, and became the first person in history to receive two Nobel Prizes in two distinct sciences.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#biography" class="btn btn-primary" data-scroll-target="#biography">
+              <span>Explore Her Journey</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+            <a href="#research" class="btn btn-secondary" data-scroll-target="#research">
+              <span>Discover Her Research</span>
+              <i class="fa-solid fa-atom" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <div class="hero-highlights" aria-label="Core Scientific Milestones">
+            <div class="highlight-item">
+              <span class="highlight-num">2</span>
+              <span class="highlight-text">Nobel Prizes<br><small>Physics (1903) &amp; Chemistry (1911)</small></span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-num">2</span>
+              <span class="highlight-text">Scientific Disciplines<br><small>First person honored in two fields</small></span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-num">84 &amp; 88</span>
+              <span class="highlight-text">Pioneering Radioactivity<br><small>Discovered Polonium &amp; Radium</small></span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero-portrait-frame fade-element is-visible">
+          <div class="portrait-mat">
+            <img
+              src="images/hero/marie-curie-c1920s.jpg"
+              alt="Historical portrait of Marie Curie taken circa 1920s"
+              class="hero-portrait-img"
+              loading="eager"
+              width="520"
+              height="650"
+            >
+          </div>
+          <figcaption class="portrait-caption">
+            <span class="plate-label">PLATE I</span>
+            <span>Marie Skłodowska Curie, c. 1920s. Public domain archival photograph via Wikimedia Commons.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         C. BIOGRAPHY SECTION
+         ========================================================= -->
+    <section id="biography" class="section section-ivory" aria-labelledby="biography-title">
+      <div class="container">
+        <header class="section-header fade-element">
+          <span class="section-kicker">Chapter I &middot; Life &amp; Origins</span>
+          <h2 id="biography-title" class="section-title">The Life of Marie Skłodowska Curie</h2>
+          <p class="section-lead">From occupied Warsaw to the lecture halls of Paris, a portrait of intellectual rigor, personal sacrifice, and quiet resilience.</p>
+        </header>
+
+        <div class="editorial-two-col">
+          <!-- Left Column: Archival Dossier & Historical Portraits -->
+          <aside class="bio-sidebar">
+            <div id="personal-details" class="dossier-card fade-element">
+              <div class="dossier-header">
+                <span class="dossier-stamp">ARCHIVAL DOSSIER</span>
+                <h3>Biographical Record</h3>
+              </div>
+              <dl class="dossier-list">
+                <div class="dossier-row">
+                  <dt>Full Name</dt>
+                  <dd>Marie Skłodowska Curie (born Maria Salomea Skłodowska)</dd>
+                </div>
+                <div class="dossier-row">
+                  <dt>Birth</dt>
+                  <dd>7 November 1867</dd>
+                </div>
+                <div class="dossier-row">
+                  <dt>Birthplace</dt>
+                  <dd>Warsaw, Congress Poland (Russian Empire)</dd>
+                </div>
+                <div class="dossier-row">
+                  <dt>Nationality</dt>
+                  <dd>Polish and naturalized French</dd>
+                </div>
+                <div class="dossier-row">
+                  <dt>Profession</dt>
+                  <dd>Physicist and Chemist</dd>
+                </div>
+                <div class="dossier-row">
+                  <dt>Death</dt>
+                  <dd>4 July 1934 (Passy, Haute-Savoie, France)</dd>
+                </div>
+                <div class="dossier-row">
+                  <dt>Major Contributions</dt>
+                  <dd>Pioneered radioactivity research, coined the term <em>radioactivity</em>, discovered polonium &amp; radium, isolated metallic radium, directed WWI mobile X-ray services</dd>
+                </div>
+              </dl>
+            </div>
+
+            <figure class="archival-figure fade-element">
+              <img
+                src="images/biography/maria-sklodowska-1883.jpg"
+                alt="Portrait of young Maria Skłodowska in Warsaw, circa 1883"
+                loading="lazy"
+                width="480"
+                height="600"
+              >
+              <figcaption>
+                <span class="plate-label">PLATE II</span>
+                Maria Skłodowska, ca. 1883, around the time of her gymnasium graduation in Warsaw.
+              </figcaption>
+            </figure>
+
+            <figure class="archival-figure fade-element">
+              <img
+                src="images/biography/pierre-and-marie-curie-1903.jpg"
+                alt="Pierre and Marie Curie in their Paris laboratory with ionization apparatus"
+                loading="lazy"
+                width="540"
+                height="400"
+              >
+              <figcaption>
+                <span class="plate-label">PLATE III</span>
+                Pierre and Marie Curie in their Paris laboratory demonstrating their ionization measurement apparatus, c. 1903&ndash;1904.
+              </figcaption>
+            </figure>
+          </aside>
+
+          <!-- Right Column: Narrative Biography -->
+          <div class="bio-narrative">
+            <article id="early-life" class="narrative-block fade-element">
+              <h3>Family Background &amp; Childhood in Warsaw</h3>
+              <p class="dropcap">
+                Maria Salomea Skłodowska was born in Warsaw on 7 November 1867, the youngest of five children in a family deeply devoted to education and Polish cultural identity. Her father, Władysław Skłodowski, taught mathematics and physics; her mother, Bronisława Boguska, directed a respected boarding school for girls until tuberculosis forced her resignation. Living under Tsarist Russian rule, the family experienced both political restriction and severe financial loss after Władysław lost his academic post for patriotic sympathies.
+              </p>
+              <p>
+                Tragedy marked Maria's childhood early. Her eldest sister Zofia died of typhus in 1876, and her mother passed away in 1878 when Maria was only ten. Seeking refuge in books and her father's cabinet of scientific instruments, she developed an extraordinary capacity for concentration and analytical thought, memorizing entire passages of poetry and excelling across mathematics, languages, and natural sciences.
+              </p>
+            </article>
+
+            <article class="narrative-block fade-element">
+              <h3>Personal Life &amp; Marriage to Pierre Curie</h3>
+              <p>
+                In the spring of 1894, while completing her second Sorbonne degree and searching for laboratory space to study the magnetic properties of steel, Marie was introduced by Polish physicist Józef Wierusz-Kowalski to <strong>Pierre Curie</strong>, then laboratory chief at the Municipal School of Industrial Physics and Chemistry (ESPCI). Pierre was already respected across Europe for discovering piezoelectricity alongside his brother Jacques and formulating Curie's law in magnetism.
+              </p>
+              <p>
+                Their bond was rooted in shared simplicity, idealism, and devotion to pure science. They married in a modest civil ceremony on 26 July 1895 in Sceaux, wearing dark practical garments rather than a traditional gown so they could wear them afterward in the laboratory, and spent their honeymoon cycling through the French countryside. Together they raised two daughters: <strong>Irène</strong> (born 1897, who later won the 1935 Nobel Prize in Chemistry with Frédéric Joliot) and <strong>Ève</strong> (born 1904, accomplished pianist, writer, and her mother's biographer).
+              </p>
+            </article>
+
+            <article class="narrative-block fade-element">
+              <h3>Advancing Women's Participation in Science</h3>
+              <p>
+                At a time when European universities routinely barred women from academic chairs and doctoral candidacy, Marie Curie refused to treat scientific inquiry as a male domain. She became the first woman in France to earn a Doctor of Science degree in physics (1903), the first woman awarded a Nobel Prize (1903), and the first female professor at the University of Paris (1906).
+              </p>
+              <p>
+                Throughout her tenure at the Radium Institute and later during the First World War, she actively recruited, mentored, and trained female physicists, chemists, and medical radiographers—including Ellen Gleditsch, Harriet Brooks, Marguerite Perey (discoverer of francium), and her daughter Irène—creating an international network of women scientists that reshaped twentieth-century physics and chemistry.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         D. EDUCATION SECTION (VERTICAL TIMELINE)
+         ========================================================= -->
+    <section id="education" class="section section-white" aria-labelledby="education-title">
+      <div class="container">
+        <header class="section-header fade-element">
+          <span class="section-kicker">Chapter II &middot; Intellectual Formation</span>
+          <h2 id="education-title" class="section-title">Educational Journey: Warsaw to the Sorbonne</h2>
+          <p class="section-lead">Barred from Polish universities because of her gender, Maria Skłodowska forged her own path through clandestine academies and years of patient saving.</p>
+        </header>
+
+        <ol class="vertical-timeline" aria-label="Educational Timeline">
+          <li class="timeline-entry fade-element">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-date">1878 &ndash; 1883</div>
+            <div class="timeline-card">
+              <h3>Early Education &amp; Gold Medal in Warsaw</h3>
+              <p>Educated first at Jadwiga Sikorska's private boarding school and then at the Russian-administered Imperial Girls' Gymnasium in Warsaw, Maria graduated in June 1883 at age fifteen, receiving the prestigious gold medal for academic distinction.</p>
+            </div>
+          </li>
+
+          <li class="timeline-entry fade-element">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-date">1885 &ndash; 1891</div>
+            <div class="timeline-card">
+              <h3>The Secret Flying University &amp; Years as Governess</h3>
+              <p>Because the University of Warsaw did not admit women, Maria and her sister Bronisława joined the clandestine <em>Uniwersytet Latający</em> ("Flying University"), meeting secretly in private Warsaw homes to study anatomy, natural history, and sociology. To fund Bronisława's medical degree in Paris, Maria worked for years as a private governess in Szczuki and Warsaw while performing self-directed chemistry experiments at the Museum of Industry and Agriculture.</p>
+            </div>
+          </li>
+
+          <li class="timeline-entry fade-element">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-date">November 1891</div>
+            <div class="timeline-card">
+              <h3>Arrival in Paris &amp; Enrollment at the Sorbonne</h3>
+              <p>At age twenty-four, Maria traveled fourth-class by train to Paris and enrolled at the Faculty of Sciences of the University of Paris (the Sorbonne), signing the register as "Marie Skłodowska." Living in an unheated sixth-floor garret in the Latin Quarter, she devoted every waking hour to lectures, libraries, and laboratory work.</p>
+            </div>
+          </li>
+
+          <li class="timeline-entry fade-element">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-date">July 1893</div>
+            <div class="timeline-card">
+              <h3>Degree in Physics (Licence ès Sciences Physiques)</h3>
+              <p>Despite catching up on French scientific terminology while enduring hunger and winter cold, Marie placed <strong>first in her class</strong> in the physical sciences licensing examination, earning an Alexandrowitch scholarship from Poland that allowed her to stay for a second degree.</p>
+            </div>
+          </li>
+
+          <li class="timeline-entry fade-element">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-date">July 1894</div>
+            <div class="timeline-card">
+              <h3>Degree in Mathematics (Licence ès Sciences Mathématiques)</h3>
+              <p>One year later, she completed her second licence, placing <strong>second in her cohort</strong> in mathematics. That same year, she received a commission from the Society for the Encouragement of National Industry to investigate the magnetic properties of various steels—the project that brought her into collaboration with Pierre Curie.</p>
+            </div>
+          </li>
+
+          <li class="timeline-entry fade-element">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-date">1897 &ndash; 25 June 1903</div>
+            <div class="timeline-card">
+              <h3>Doctoral Research &amp; Historic Sorbonne Defense</h3>
+              <p>Choosing Henri Becquerel's newly observed uranium rays as the topic of her doctoral thesis, Marie defended <em>Recherches sur les substances radioactives</em> on 25 June 1903 before Nobel-caliber examiners Gabriel Lippmann, Henri Moissan, and Edmond Bouty—becoming the first woman in France to receive a Doctor of Science degree in physics.</p>
+              <figure class="archival-figure" style="margin-top: 16px; max-width: 340px;">
+                <img src="images/gallery/marie-curie-1903-nobel.jpg" alt="Marie Curie in 1903, the year of her Sorbonne doctoral defense and Nobel Prize in Physics" loading="lazy" width="340" height="425">
+                <figcaption><span class="plate-label">ARCHIVE</span> Marie Curie in 1903, year of her Sorbonne doctorate.</figcaption>
+              </figure>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         E. CAREER AND STRUGGLES SECTION + CAREER GRAPH
+         ========================================================= -->
+    <section id="career" class="section section-navy" aria-labelledby="career-title">
+      <div class="container">
+        <header class="section-header section-header-light fade-element">
+          <span class="section-kicker">Chapter III &middot; Perseverance &amp; Breakthroughs</span>
+          <h2 id="career-title" class="section-title">Career, Struggles &amp; Historical Milestones</h2>
+          <p class="section-lead">Every discovery demanded extraordinary endurance against poverty, institutional exclusion, hazardous working conditions, and personal grief.</p>
+        </header>
+
+        <div id="challenges" class="struggles-grid">
+          <article class="struggle-card fade-element">
+            <div class="struggle-icon"><i class="fa-solid fa-coins" aria-hidden="true"></i></div>
+            <h3>Financial Hardship</h3>
+            <p>During her Sorbonne years, Marie lived on bread, butter, and tea in an unheated attic where water froze in the basin, once fainting from malnutrition. Later, she and Pierre worked without dedicated research grants, financing early ore processing from modest teaching salaries.</p>
+          </article>
+
+          <article class="struggle-card fade-element">
+            <div class="struggle-icon"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i></div>
+            <h3>Gender &amp; Institutional Barriers</h3>
+            <p>Denied admission to the University of Kraków in 1891, initially omitted from the 1903 Nobel nomination until Pierre protested to the committee, and rejected in 1911 by the French Academy of Sciences by a single vote, Marie faced persistent skepticism from male-dominated academies.</p>
+          </article>
+
+          <article class="struggle-card fade-element">
+            <div class="struggle-icon"><i class="fa-solid fa-flask" aria-hidden="true"></i></div>
+            <h3>Primitive Laboratory Conditions</h3>
+            <p>Between 1898 and 1902, Marie and Pierre worked in a former dissecting shed on Rue Lhomond with a leaking glass roof, dirt floor, and no fume hoods. There, Marie stirred boiling vats of pitchblende residue with an iron rod nearly as tall as herself.</p>
+          </article>
+
+          <article class="struggle-card fade-element">
+            <div class="struggle-icon"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i></div>
+            <h3>First Female Professor at the Sorbonne</h3>
+            <p>After Pierre was tragically killed in a Paris street accident on 19 April 1906, the Sorbonne offered Marie his vacant Chair of Physics. On 5 November 1906, she delivered her inaugural lecture to a packed amphitheater, picking up mid-sentence where Pierre's notes had ended.</p>
+          </article>
+
+          <article class="struggle-card fade-element">
+            <div class="struggle-icon"><i class="fa-solid fa-truck-medical" aria-hidden="true"></i></div>
+            <h3>World War I Mobile X-Ray Units</h3>
+            <p>In 1914, Marie suspended laboratory research to organize France's wartime radiology service, converting 20 vehicles into mobile X-ray clinics ("Petites Curies") and installing 200 stationary radiological units at field hospitals—saving thousands of wounded soldiers' lives.</p>
+          </article>
+
+          <article class="struggle-card fade-element">
+            <div class="struggle-icon"><i class="fa-solid fa-building-columns" aria-hidden="true"></i></div>
+            <h3>Founding the Radium Institute</h3>
+            <p>Advocating tirelessly for dedicated research facilities, she helped establish the Institut du Radium (now Institut Curie) in Paris (completed 1914) and later the Radium Institute in Warsaw (opened 1932), uniting fundamental physics with medical oncology.</p>
+          </article>
+        </div>
+
+        <!-- Interactive Career Milestone Chart -->
+        <div id="career-timeline" class="career-chart-panel fade-element">
+          <div class="chart-header">
+            <div>
+              <span class="section-kicker">Interactive Historical Chronology</span>
+              <h3>Scientific Career Milestone Graph (1891&ndash;1934)</h3>
+              <p class="chart-note">Plotted strictly from verified historical milestones categorized by career phase—no fabricated numerical scores. Click any milestone point on the graph or select a filter below.</p>
+            </div>
+            <div class="chart-filters" role="group" aria-label="Filter career milestones by phase">
+              <button type="button" class="filter-chip is-active" data-phase="all">All Phases</button>
+              <button type="button" class="filter-chip" data-phase="1">Academic Formation</button>
+              <button type="button" class="filter-chip" data-phase="2">Breakthrough Discovery</button>
+              <button type="button" class="filter-chip" data-phase="3">Global Recognition</button>
+              <button type="button" class="filter-chip" data-phase="4">Humanitarian &amp; Institutional</button>
+            </div>
+          </div>
+
+          <div class="chart-layout">
+            <div class="chart-canvas-wrap">
+              <canvas id="careerChart" aria-label="Interactive timeline chart of Marie Curie's scientific career milestones from 1891 to 1934"></canvas>
+              <noscript>
+                <p>Enable JavaScript to interact with the career milestone chart. All milestone records are listed in the surrounding sections.</p>
+              </noscript>
+            </div>
+
+            <div class="milestone-inspector" id="milestone-inspector" aria-live="polite">
+              <div class="inspector-meta">
+                <span class="inspector-year" id="inspector-year">1898</span>
+                <span class="inspector-category" id="inspector-category">Breakthrough Discovery</span>
+              </div>
+              <h4 id="inspector-title">Discovery of Polonium &amp; Radium</h4>
+              <p id="inspector-desc">In July and December 1898, Marie and Pierre Curie announced two previously unknown elements isolated from pitchblende ore—polonium (named for Poland) and radium—after Marie introduced the term "radioactivity."</p>
+              <p class="inspector-location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> <span id="inspector-location">ESPCI Shed Laboratory, Rue Lhomond, Paris</span></p>
+              <div class="inspector-nav">
+                <button type="button" class="btn-outline-sm" id="prev-milestone" aria-label="Previous historical milestone">&larr; Previous</button>
+                <span class="inspector-counter" id="inspector-counter">4 / 10</span>
+                <button type="button" class="btn-outline-sm" id="next-milestone" aria-label="Next historical milestone">Next &rarr;</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         F. SCIENTIFIC RESEARCH SECTION
+         ========================================================= -->
+    <section id="research" class="section section-ivory" aria-labelledby="research-title">
+      <div class="container">
+        <header class="section-header fade-element">
+          <span class="section-kicker">Chapter IV &middot; The Science of the Atom</span>
+          <h2 id="research-title" class="section-title">Scientific Research &amp; Radioactivity</h2>
+          <p class="section-lead">How precision electrometry and relentless chemical fractionation overturned nineteenth-century physics and revealed that the atom itself possesses internal structure.</p>
+        </header>
+
+        <!-- Radioactivity Explainer & Visual Schematic -->
+        <div id="radioactivity" class="research-feature-grid fade-element">
+          <div class="research-copy">
+            <h3>1. Understanding Radioactivity</h3>
+            <p>
+              In 1896, French physicist <strong>Henri Becquerel</strong> noticed that uranium salts spontaneously fogged photographic plates without sunlight. Seeking a doctoral thesis topic, Marie Curie decided to measure these mysterious "uranium rays" quantitatively rather than relying on photographic film.
+            </p>
+            <p>
+              Using a sensitive <strong>quartz piezoelectrometer</strong> invented by Pierre and Jacques Curie, she measured the faint electrical currents generated when radiation ionized the surrounding air. Her crucial insight was astonishing: the intensity of radiation depended <em>solely on the amount of uranium present</em>, regardless of chemical compound, temperature, or light. She concluded that radiation was an <strong>atomic property</strong>—a phenomenon she named <strong>radioactivity</strong> in 1898.
+            </p>
+            <p>
+              When she tested raw mineral ores such as <strong>pitchblende</strong> (uraninite) and chalcolite, their electrical activity was up to four times greater than pure uranium could explain—proving an unknown, far more active element had to be hidden inside.
+            </p>
+          </div>
+
+          <div class="scientific-diagram-card">
+            <div class="diagram-header">
+              <span class="plate-label">SCHEMATIC FIG. 01</span>
+              <h4>From Pitchblende Ore to Atomic Discovery</h4>
+            </div>
+            <svg viewBox="0 0 520 310" class="scientific-svg" role="img" aria-labelledby="svg-diagram-title">
+              <title id="svg-diagram-title">Diagram showing pitchblende fractionation into Polonium and Radium and ionizing radiation measurement</title>
+              <!-- Ore Block -->
+              <rect x="20" y="30" width="135" height="72" rx="4" fill="#101C2C" stroke="#C5A46D" stroke-width="1.5"/>
+              <text x="87" y="58" text-anchor="middle" fill="#C5A46D" font-size="11" font-weight="600" font-family="Inter, sans-serif">RAW ORE</text>
+              <text x="87" y="77" text-anchor="middle" fill="#F5F0E7" font-size="14" font-weight="700" font-family="Playfair Display, serif">Pitchblende</text>
+              <text x="87" y="93" text-anchor="middle" fill="#F5F0E7" font-size="10" opacity="0.8" font-family="Inter, sans-serif">4x expected activity</text>
+
+              <!-- Arrow to Fractionation -->
+              <line x1="155" y1="66" x2="195" y2="66" stroke="#287C80" stroke-width="2"/>
+              <polygon points="195,61 205,66 195,71" fill="#287C80"/>
+
+              <!-- Chemical Fractionation -->
+              <rect x="205" y="24" width="130" height="84" rx="4" fill="#FFFFFF" stroke="#287C80" stroke-width="1.5"/>
+              <text x="270" y="48" text-anchor="middle" fill="#287C80" font-size="10.5" font-weight="700" font-family="Inter, sans-serif">SEPARATION</text>
+              <text x="270" y="66" text-anchor="middle" fill="#101C2C" font-size="12.5" font-weight="700" font-family="Playfair Display, serif">Fractional</text>
+              <text x="270" y="82" text-anchor="middle" fill="#101C2C" font-size="12.5" font-weight="700" font-family="Playfair Display, serif">Crystallization</text>
+              <text x="270" y="98" text-anchor="middle" fill="#292D32" font-size="9.5" font-family="Inter, sans-serif">Tons of ore residue</text>
+
+              <!-- Branching paths -->
+              <path d="M335 50 L375 50 L375 45 L390 45" fill="none" stroke="#C5A46D" stroke-width="1.8"/>
+              <path d="M335 84 L375 84 L375 118 L390 118" fill="none" stroke="#287C80" stroke-width="1.8"/>
+
+              <!-- Polonium -->
+              <rect x="390" y="16" width="112" height="62" rx="4" fill="#101C2C" stroke="#C5A46D" stroke-width="1.5"/>
+              <text x="404" y="34" fill="#C5A46D" font-size="11" font-weight="700" font-family="Inter, sans-serif">84</text>
+              <text x="446" y="50" text-anchor="middle" fill="#FFFFFF" font-size="20" font-weight="700" font-family="Playfair Display, serif">Po</text>
+              <text x="446" y="68" text-anchor="middle" fill="#F5F0E7" font-size="10.5" font-family="Inter, sans-serif">Polonium (July 1898)</text>
+
+              <!-- Radium -->
+              <rect x="390" y="88" width="112" height="62" rx="4" fill="#287C80" stroke="#101C2C" stroke-width="1.5"/>
+              <text x="404" y="106" fill="#F5F0E7" font-size="11" font-weight="700" font-family="Inter, sans-serif">88</text>
+              <text x="446" y="122" text-anchor="middle" fill="#FFFFFF" font-size="20" font-weight="700" font-family="Playfair Display, serif">Ra</text>
+              <text x="446" y="140" text-anchor="middle" fill="#F5F0E7" font-size="10.5" font-family="Inter, sans-serif">Radium (Dec 1898)</text>
+
+              <!-- Bottom: Radiation Measurement Principle -->
+              <line x1="20" y1="175" x2="500" y2="175" stroke="#101C2C" stroke-opacity="0.15" stroke-dasharray="3 3"/>
+              <text x="20" y="198" fill="#101C2C" font-size="11.5" font-weight="700" font-family="Inter, sans-serif">CURIE QUARTZ PIEZOELECTROMETER PRINCIPLE</text>
+
+              <rect x="20" y="212" width="140" height="76" rx="4" fill="#F5F0E7" stroke="#101C2C" stroke-opacity="0.25"/>
+              <text x="90" y="236" text-anchor="middle" fill="#101C2C" font-size="11" font-weight="600" font-family="Inter, sans-serif">1. Sample Placed</text>
+              <text x="90" y="254" text-anchor="middle" fill="#292D32" font-size="10" font-family="Inter, sans-serif">Radioactive sample</text>
+              <text x="90" y="269" text-anchor="middle" fill="#292D32" font-size="10" font-family="Inter, sans-serif">between metal plates</text>
+
+              <line x1="160" y1="250" x2="188" y2="250" stroke="#C5A46D" stroke-width="2"/>
+              <polygon points="188,245 198,250 188,255" fill="#C5A46D"/>
+
+              <rect x="198" y="212" width="136" height="76" rx="4" fill="#F5F0E7" stroke="#101C2C" stroke-opacity="0.25"/>
+              <text x="266" y="236" text-anchor="middle" fill="#101C2C" font-size="11" font-weight="600" font-family="Inter, sans-serif">2. Air Ionization</text>
+              <text x="266" y="254" text-anchor="middle" fill="#292D32" font-size="10" font-family="Inter, sans-serif">Rays ionize air, creating</text>
+              <text x="266" y="269" text-anchor="middle" fill="#292D32" font-size="10" font-family="Inter, sans-serif">measurable micro-current</text>
+
+              <line x1="334" y1="250" x2="362" y2="250" stroke="#C5A46D" stroke-width="2"/>
+              <polygon points="362,245 372,250 362,255" fill="#C5A46D"/>
+
+              <rect x="372" y="212" width="130" height="76" rx="4" fill="#F5F0E7" stroke="#287C80" stroke-width="1.2"/>
+              <text x="437" y="236" text-anchor="middle" fill="#287C80" font-size="11" font-weight="700" font-family="Inter, sans-serif">3. Balanced Charge</text>
+              <text x="437" y="254" text-anchor="middle" fill="#292D32" font-size="10" font-family="Inter, sans-serif">Quartz crystal tension</text>
+              <text x="437" y="269" text-anchor="middle" fill="#292D32" font-size="10" font-family="Inter, sans-serif">quantifies element mass</text>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Discoveries Grid: Polonium, Radium, Isolation, Collaboration, Significance, Applications -->
+        <div class="research-pillars">
+          <article id="polonium" class="research-card fade-element">
+            <span class="element-badge">Element 84 &middot; Po &middot; July 1898</span>
+            <h3>2. Discovery of Polonium</h3>
+            <p>Working alongside Pierre, Marie tracked an intensely radioactive fraction precipitated with bismuth. In July 1898 they published a landmark paper announcing a new metal 400 times more active than uranium, naming it <strong>polonium</strong> in honor of Marie's occupied homeland, Poland.</p>
+          </article>
+
+          <article id="radium" class="research-card fade-element">
+            <span class="element-badge">Element 88 &middot; Ra &middot; December 1898</span>
+            <h3>3. Discovery of Radium</h3>
+            <p>Five months later, on 26 December 1898, the Curies and chemist Gustave Bémont announced a second, even more extraordinary element associated with barium in pitchblende: <strong>radium</strong> (from Latin <em>radius</em>, "ray"), exhibiting a millionfold greater radioactivity than uranium and glowing faintly in the dark.</p>
+          </article>
+
+          <article class="research-card fade-element">
+            <span class="element-badge">1898 &ndash; 1910 &middot; Radiochemistry</span>
+            <h3>4. Isolation &amp; Study of Elements</h3>
+            <p>Skeptical chemists demanded tangible proof and an atomic weight. Processing metric tons of pitchblende ore residue donated from St. Joachimsthal (Bohemia), Marie extracted 0.1 grams of pure radium chloride in 1902 (determining radium's atomic weight as 225, later refined to 226) and finally isolated pure metallic radium in 1910 with André-Louis Debierne.</p>
+          </article>
+
+          <article class="research-card fade-element">
+            <span class="element-badge">Partnership &middot; ESPCI Paris</span>
+            <h3>5. Collaboration with Pierre Curie</h3>
+            <p>Recognizing the urgency of Marie's 1898 findings, Pierre suspended his own crystallography work to join her. They formed a complementary scientific partnership: Pierre investigated the physical nature, thermal output, and magnetic deflection of rays, while Marie led chemical separation and atomic weight measurement.</p>
+          </article>
+
+          <article class="research-card fade-element">
+            <span class="element-badge">Atomic Theory Revolution</span>
+            <h3>6. Scientific Significance</h3>
+            <p>Before the Curies, atoms were widely thought to be immutable, indivisible building blocks. Demonstrating that elements emit energy spontaneously and transmute over time laid the experimental foundation for nuclear physics, Ernest Rutherford's atomic model, and modern radiochemistry.</p>
+          </article>
+
+          <article class="research-card fade-element">
+            <span class="element-badge">Medicine &amp; Industry</span>
+            <h3>7. Applications &amp; Influence</h3>
+            <p>Curie's discoveries catalyzed early radiation oncology ("curietherapy") for treating tumors, inspired international standards for measuring radioactivity (the <em>curie</em> unit and international radium standard she prepared in 1911), and transformed diagnostic radiography during World War I.</p>
+          </article>
+        </div>
+
+        <!-- Laboratory Photographs Pair -->
+        <div class="lab-photo-pair">
+          <figure class="archival-figure fade-element">
+            <img
+              src="images/research/marie-curie-laboratory.jpg"
+              alt="Marie Curie working at her laboratory bench surrounded by glassware"
+              loading="lazy"
+              width="600"
+              height="420"
+            >
+            <figcaption>
+              <span class="plate-label">PLATE IV</span>
+              Marie Curie in her Paris laboratory, c. 1900&ndash;1912. Historical archive via Wikimedia Commons.
+            </figcaption>
+          </figure>
+          <figure class="archival-figure fade-element">
+            <img
+              src="images/research/curie-laboratory-1900.jpg"
+              alt="Maria Skłodowska-Curie and Pierre Curie working with scientific instruments in 1900"
+              loading="lazy"
+              width="600"
+              height="420"
+            >
+            <figcaption>
+              <span class="plate-label">PLATE V</span>
+              Maria Skłodowska-Curie and Pierre Curie in the Rue Lhomond laboratory, c. 1900. National Digital Archives / Wikimedia Commons.
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Nobel Prize Research Explanation -->
+        <div id="nobel-research" class="nobel-research-box fade-element">
+          <div class="nobel-box-header">
+            <span class="section-kicker">Official Nobel Prize Citations</span>
+            <h3>The Research Behind Two Historic Nobel Prizes</h3>
+          </div>
+          <div class="nobel-dual-grid">
+            <article class="nobel-panel">
+              <div class="nobel-year-pill">1903 &middot; Physics</div>
+              <h4>1903 Nobel Prize in Physics</h4>
+              <p class="nobel-laureates">Shared with <strong>Pierre Curie</strong> and <strong>Henri Becquerel</strong> (Curie share: 1/4)</p>
+              <blockquote class="nobel-citation">
+                &ldquo;in recognition of the extraordinary services they have rendered by their joint researches on the radiation phenomena discovered by Professor Henri Becquerel.&rdquo;
+              </blockquote>
+              <p>The Royal Swedish Academy of Sciences honored the Curies' systematic electrical investigation of uranium and thorium radiation, establishing radioactivity as an intrinsic atomic phenomenon and identifying two dramatically active new substances inside pitchblende.</p>
+            </article>
+
+            <article class="nobel-panel">
+              <div class="nobel-year-pill">1911 &middot; Chemistry</div>
+              <h4>1911 Nobel Prize in Chemistry</h4>
+              <p class="nobel-laureates">Awarded solely to <strong>Marie Curie</strong> (University of Paris, Prize share: 1/1)</p>
+              <blockquote class="nobel-citation">
+                &ldquo;in recognition of her services to the advancement of chemistry by the discovery of the elements radium and polonium, by the isolation of radium and the study of the nature and compounds of this remarkable element.&rdquo;
+              </blockquote>
+              <p>Following Pierre's death in 1906, Marie persisted in isolating pure metallic radium in 1910, settling all scientific skepticism and precisely characterizing radium's chemical compounds, spectrum, and atomic weight.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         G. AWARDS AND ACHIEVEMENTS SECTION
+         ========================================================= -->
+    <section id="awards" class="section section-white" aria-labelledby="awards-title">
+      <div class="container">
+        <header class="section-header fade-element">
+          <span class="section-kicker">Chapter V &middot; Honors &amp; Milestones</span>
+          <h2 id="awards-title" class="section-title">Awards &amp; Historic Achievements</h2>
+          <p class="section-lead">Milestones that redefined scientific excellence and opened doors previously closed to women around the globe.</p>
+        </header>
+
+        <div class="awards-grid">
+          <article class="award-card fade-element">
+            <div class="award-top">
+              <span class="award-year">1903</span>
+              <i class="fa-solid fa-award award-icon" aria-hidden="true"></i>
+            </div>
+            <h3>Nobel Prize in Physics</h3>
+            <p>Awarded jointly with Pierre Curie and Henri Becquerel for foundational research into radiation phenomena—establishing radioactivity as a cornerstone of modern physics.</p>
+          </article>
+
+          <article class="award-card fade-element">
+            <div class="award-top">
+              <span class="award-year">1903</span>
+              <i class="fa-solid fa-venus award-icon" aria-hidden="true"></i>
+            </div>
+            <h3>First Woman to Receive a Nobel Prize</h3>
+            <p>In December 1903, Marie Curie broke an unprecedented barrier in international science by becoming the first female Nobel laureate in any category.</p>
+          </article>
+
+          <article class="award-card fade-element">
+            <div class="award-top">
+              <span class="award-year">1911</span>
+              <i class="fa-solid fa-atom award-icon" aria-hidden="true"></i>
+            </div>
+            <h3>Nobel Prize in Chemistry</h3>
+            <p>Sole recipient for discovering polonium and radium, isolating pure metallic radium, and characterizing the chemistry of radioactive elements.</p>
+          </article>
+
+          <article class="award-card fade-element">
+            <div class="award-top">
+              <span class="award-year">1903 &amp; 1911</span>
+              <i class="fa-solid fa-medal award-icon" aria-hidden="true"></i>
+            </div>
+            <h3>First Person Honored in Two Sciences</h3>
+            <p>Marie Curie became the first person in history—and remains the only individual—to receive Nobel Prizes in two distinct scientific fields: Physics and Chemistry.</p>
+          </article>
+
+          <article class="award-card fade-element">
+            <div class="award-top">
+              <span class="award-year">1903 &ndash; 1909</span>
+              <i class="fa-solid fa-landmark award-icon" aria-hidden="true"></i>
+            </div>
+            <h3>Davy, Matteucci &amp; Cresson Medals</h3>
+            <p>Honored by Britain's Royal Society (Davy Medal, 1903), the Italian Society of Sciences (Matteucci Medal, 1904), and the Franklin Institute (Elliott Cresson Medal, 1909), alongside the French Academy's Gegner Prize three times.</p>
+          </article>
+
+          <article class="award-card fade-element">
+            <div class="award-top">
+              <span class="award-year">1914 &ndash; 1934</span>
+              <i class="fa-solid fa-heart-pulse award-icon" aria-hidden="true"></i>
+            </div>
+            <h3>Medical Radiation &amp; Global Leadership</h3>
+            <p>Pioneered mobile field radiography during WWI, established the Paris and Warsaw Radium Institutes, served on the League of Nations International Committee on Intellectual Cooperation, and advanced cancer radiotherapy.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         H. SELECTED WORKS AND PUBLICATIONS
+         ========================================================= -->
+    <section id="publications" class="section section-ivory" aria-labelledby="publications-title">
+      <div class="container">
+        <header class="section-header fade-element">
+          <span class="section-kicker">Chapter VI &middot; Primary Scientific Texts</span>
+          <h2 id="publications-title" class="section-title">Selected Works &amp; Original Publications</h2>
+          <p class="section-lead">Authored directly by Marie Curie between 1903 and her final years. These primary scientific treatises are distinct from later biographies and modern commentary presented in the following section.</p>
+        </header>
+
+        <div class="distinction-banner fade-element" role="note">
+          <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+          <span><strong>Archival Distinction:</strong> Works listed below are Marie Curie's <em>original scientific publications</em> in French (first editions and posthumous lecture compilations). Modern biographies about her appear separately under <a href="#books">Books About Marie Curie</a>.</span>
+        </div>
+
+        <div class="publications-grid">
+          <article class="publication-card fade-element">
+            <div class="pub-cover pub-cover-1903" aria-label="Archival facsimile title cover for Recherches sur les substances radioactives (1903)">
+              <span class="pub-cover-badge">Original Thesis &middot; 1903</span>
+              <div class="pub-cover-inner">
+                <span class="pub-author">M<sup>me</sup> SKŁODOWSKA-CURIE</span>
+                <h4>Recherches sur les substances radioactives</h4>
+                <span class="pub-imprint">Gauthier-Villars, Paris &middot; 1903</span>
+              </div>
+            </div>
+            <div class="pub-body">
+              <div class="pub-meta">
+                <span class="pub-year">1903</span>
+                <span class="pub-type">Doctoral Dissertation</span>
+              </div>
+              <h3>Recherches sur les substances radioactives</h3>
+              <p>Marie Curie's historic doctoral thesis presented to the Faculty of Sciences of Paris in June 1903, documenting her discovery of polonium and radium and proving radioactivity is an atomic property.</p>
+              <button
+                type="button"
+                class="btn btn-outline pub-detail-btn"
+                data-modal-kind="publication"
+                data-item-id="recherches-1903"
+              >
+                View Details <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+
+          <article class="publication-card fade-element">
+            <div class="pub-cover pub-cover-1910" aria-label="Archival facsimile title cover for Traité de radioactivité (1910)">
+              <span class="pub-cover-badge">Original Treatise &middot; 1910</span>
+              <div class="pub-cover-inner">
+                <span class="pub-author">M<sup>me</sup> P. CURIE</span>
+                <h4>Traité de radioactivité</h4>
+                <span class="pub-imprint">Tomes I &amp; II &middot; Gauthier-Villars, 1910</span>
+              </div>
+            </div>
+            <div class="pub-body">
+              <div class="pub-meta">
+                <span class="pub-year">1910</span>
+                <span class="pub-type">Two-Volume Treatise</span>
+              </div>
+              <h3>Traité de radioactivité</h3>
+              <p>Published in two comprehensive volumes by Gauthier-Villars, this monumental work synthesized her Sorbonne lecture courses and consolidated early twentieth-century physics and chemistry of radioactive matter.</p>
+              <button
+                type="button"
+                class="btn btn-outline pub-detail-btn"
+                data-modal-kind="publication"
+                data-item-id="traite-1910"
+              >
+                View Details <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+
+          <article class="publication-card fade-element">
+            <div class="pub-cover pub-cover-radioactivite" aria-label="Archival facsimile title cover for Radioactivité (1910 Sorbonne lectures / 1935 posthumous edition)">
+              <span class="pub-cover-badge">Sorbonne Lectures (1910) / 1935 Ed.</span>
+              <div class="pub-cover-inner">
+                <span class="pub-author">M<sup>me</sup> PIERRE CURIE</span>
+                <h4>Radioactivité</h4>
+                <span class="pub-imprint">Sorbonne Course (1910) &middot; Hermann &amp; Cie (1935)</span>
+              </div>
+            </div>
+            <div class="pub-body">
+              <div class="pub-meta">
+                <span class="pub-year">1910 / 1935</span>
+                <span class="pub-type">Lecture Synthesis</span>
+              </div>
+              <h3>Radioactivité</h3>
+              <p>Rooted in her 1910 Sorbonne radioactivity course and finalized posthumously by Irène and Frédéric Joliot-Curie (Hermann &amp; Cie, 1935), uniting her lifelong teaching on atomic radiation and artificial radioactivity.</p>
+              <button
+                type="button"
+                class="btn btn-outline pub-detail-btn"
+                data-modal-kind="publication"
+                data-item-id="radioactivite-1910"
+              >
+                View Details <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         I. BOOKS ABOUT MARIE CURIE
+         ========================================================= -->
+    <section id="books" class="section section-white" aria-labelledby="books-title">
+      <div class="container">
+        <header class="section-header fade-element">
+          <span class="section-kicker">Chapter VII &middot; Recommended Biographies</span>
+          <h2 id="books-title" class="section-title">Books About Marie Curie</h2>
+          <p class="section-lead">Essential biographical portraits by her daughter and modern historians exploring her inner world, scientific rigor, and enduring human story.</p>
+        </header>
+
+        <div class="books-grid">
+          <article class="book-card fade-element">
+            <div class="book-cover-wrap">
+              <img
+                src="images/books/madame-curie-cover.jpg"
+                alt="Book cover of Madame Curie: A Biography by Ève Curie"
+                class="book-cover-img"
+                loading="lazy"
+                width="260"
+                height="390"
+              >
+            </div>
+            <div class="book-body">
+              <span class="book-category">Classic Memoir &amp; Biography (1937)</span>
+              <h3>Madame Curie: A Biography</h3>
+              <p class="book-author">By <strong>Ève Curie</strong> (Translated by Vincent Sheean)</p>
+              <p class="book-desc">Written by her younger daughter three years after Marie's death, this enduringly moving biography draws directly on family letters, notebooks, and personal memories to illuminate Marie's devotion to Poland and science.</p>
+              <button
+                type="button"
+                class="btn btn-primary-sm"
+                data-modal-kind="book"
+                data-item-id="madame-curie"
+              >
+                View Book Details
+              </button>
+            </div>
+          </article>
+
+          <article class="book-card fade-element">
+            <div class="book-cover-wrap">
+              <img
+                src="images/books/obsessive-genius-cover.jpg"
+                alt="Book cover of Obsessive Genius: The Inner World of Marie Curie by Barbara Goldsmith"
+                class="book-cover-img"
+                loading="lazy"
+                width="260"
+                height="390"
+              >
+            </div>
+            <div class="book-body">
+              <span class="book-category">Modern Historical Biography (2005)</span>
+              <h3>Obsessive Genius: The Inner World of Marie Curie</h3>
+              <p class="book-author">By <strong>Barbara Goldsmith</strong></p>
+              <p class="book-desc">Drawing on newly accessible diaries and correspondence, Barbara Goldsmith examines the emotional resilience, depression, press scandals, and unyielding scientific passion behind the public icon.</p>
+              <button
+                type="button"
+                class="btn btn-primary-sm"
+                data-modal-kind="book"
+                data-item-id="obsessive-genius"
+              >
+                View Book Details
+              </button>
+            </div>
+          </article>
+
+          <article class="book-card fade-element">
+            <div class="book-cover-wrap">
+              <img
+                src="images/books/radioactive-cover.jpg"
+                alt="Book cover of Radioactive: Marie and Pierre Curie, A Tale of Love and Fallout by Lauren Redniss"
+                class="book-cover-img"
+                loading="lazy"
+                width="260"
+                height="390"
+              >
+            </div>
+            <div class="book-body">
+              <span class="book-category">Illustrated Cultural History (2010)</span>
+              <h3>Radioactive: Marie &amp; Pierre Curie — A Tale of Love and Fallout</h3>
+              <p class="book-author">By <strong>Lauren Redniss</strong></p>
+              <p class="book-desc">A National Book Award finalist combining archival research, cyanotype artwork, and narrative history to trace how the Curies' romance and discovery of radioactivity reshaped the twentieth century.</p>
+              <button
+                type="button"
+                class="btn btn-primary-sm"
+                data-modal-kind="book"
+                data-item-id="radioactive-redniss"
+              >
+                View Book Details
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         J. IMAGE GALLERY & LIGHTBOX
+         ========================================================= -->
+    <section id="gallery" class="section section-ivory" aria-labelledby="gallery-title">
+      <div class="container">
+        <header class="section-header fade-element">
+          <span class="section-kicker">Chapter VIII &middot; Historical Archive</span>
+          <h2 id="gallery-title" class="section-title">Archival Photograph Gallery</h2>
+          <p class="section-lead">Authentic public-domain historical photographs spanning Marie Curie's youth in Warsaw, laboratory breakthroughs in Paris, Nobel honors, and World War I radiological service.</p>
+        </header>
+
+        <div class="gallery-filters fade-element" role="group" aria-label="Filter archival gallery by theme">
+          <button type="button" class="gallery-filter-btn is-active" data-filter="all">All Photographs</button>
+          <button type="button" class="gallery-filter-btn" data-filter="early">Early Life &amp; Portraits</button>
+          <button type="button" class="gallery-filter-btn" data-filter="laboratory">Laboratory &amp; Radium</button>
+          <button type="button" class="gallery-filter-btn" data-filter="nobel">Nobel &amp; Conferences</button>
+          <button type="button" class="gallery-filter-btn" data-filter="wartime">WWI X-Ray Service</button>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <figure class="gallery-item fade-element" data-category="early" tabindex="0" role="button" aria-label="Open photograph: Young Maria Skłodowska, ca. 1883">
+            <img src="images/biography/maria-sklodowska-1883.jpg" alt="Portrait of young Maria Skłodowska in Warsaw, circa 1883" loading="lazy" width="400" height="500">
+            <figcaption class="gallery-caption">
+              <span class="gallery-year">c. 1883</span>
+              <strong>Childhood &amp; Early Life in Warsaw</strong>
+              <span>Maria Skłodowska upon gymnasium graduation.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item fade-element" data-category="early" tabindex="0" role="button" aria-label="Open photograph: Marie Curie portrait, circa 1920s">
+            <img src="images/hero/marie-curie-c1920s.jpg" alt="Formal studio portrait of Marie Curie circa 1920s" loading="lazy" width="400" height="500">
+            <figcaption class="gallery-caption">
+              <span class="gallery-year">c. 1920s</span>
+              <strong>Marie Curie Portrait</strong>
+              <span>Later-career studio portrait during her Radium Institute directorship.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item fade-element" data-category="laboratory" tabindex="0" role="button" aria-label="Open photograph: Pierre and Marie Curie in their laboratory">
+            <img src="images/biography/pierre-and-marie-curie-1903.jpg" alt="Pierre and Marie Curie working with electrometer apparatus in their laboratory" loading="lazy" width="500" height="380">
+            <figcaption class="gallery-caption">
+              <span class="gallery-year">c. 1903</span>
+              <strong>Marie &amp; Pierre Curie</strong>
+              <span>With their piezoelectric ionization apparatus in Paris.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item fade-element" data-category="laboratory" tabindex="0" role="button" aria-label="Open photograph: Marie Curie in her laboratory">
+            <img src="images/research/marie-curie-laboratory.jpg" alt="Marie Curie standing beside flasks and analytical apparatus in her laboratory" loading="lazy" width="500" height="380">
+            <figcaption class="gallery-caption">
+              <span class="gallery-year">c. 1900&ndash;1912</span>
+              <strong>Laboratory &amp; Radium Research</strong>
+              <span>Isolating radioactive fractions amidst glass flasks and crucibles.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item fade-element" data-category="laboratory" tabindex="0" role="button" aria-label="Open photograph: Scientific equipment and Curie laboratory, 1900">
+            <img src="images/research/curie-laboratory-1900.jpg" alt="Marie and Pierre Curie with laboratory instruments in 1900" loading="lazy" width="500" height="380">
+            <figcaption class="gallery-caption">
+              <span class="gallery-year">1900</span>
+              <strong>Scientific Equipment</strong>
+              <span>Precision instruments used to measure minute electrical currents.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item fade-element" data-category="laboratory" tabindex="0" role="button" aria-label="Open photograph: Marie Curie working at laboratory workbench">
+            <img src="images/gallery/marie-curie-laboratory-2.jpg" alt="Marie Curie examining glass vessels at her Paris laboratory bench" loading="lazy" width="500" height="380">
+            <figcaption class="gallery-caption">
+              <span class="gallery-year">c. 1912</span>
+              <strong>Radium Chemical Purification</strong>
+              <span>Analytical work separating radioactive salts.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item fade-element" data-category="nobel" tabindex="0" role="button" aria-label="Open photograph: 1903 Nobel Prize in Physics portrait">
+            <img src="images/gallery/marie-curie-1903-nobel.jpg" alt="Official 1903 Nobel Prize portrait of Marie Curie" loading="lazy" width="400" height="500">
+            <figcaption class="gallery-caption">
+              <span class="gallery-year">1903</span>
+              <strong>1903 Nobel Prize Portrait</strong>
+              <span>First woman ever honored with a Nobel Prize (Physics).</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item fade-element" data-category="nobel" tabindex="0" role="button" aria-label="Open photograph: 1911 Nobel Prize in Chemistry portrait">
+            <img src="images/gallery/marie-curie-1911-nobel-chem.jpg" alt="Official 1911 Nobel Prize in Chemistry portrait of Marie Curie" loading="lazy" width="400" height="500">
+            <figcaption class="gallery-caption">
+              <span class="gallery-year">1911</span>
+              <strong>1911 Nobel Prize in Chemistry</strong>
+              <span>Sole recipient for isolating radium and studying its compounds.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item fade-element" data-category="nobel" tabindex="0" role="button" aria-label="Open photograph: First Solvay Conference on Physics, 1911">
+            <img src="images/gallery/solvay-conference-1911.jpg" alt="Group photograph of participants at the First Solvay Conference in Brussels, 1911, including Marie Curie and Albert Einstein" loading="lazy" width="600" height="400">
+            <figcaption class="gallery-caption">
+              <span class="gallery-year">1911</span>
+              <strong>First Solvay Conference, Brussels</strong>
+              <span>The sole woman among Einstein, Planck, Poincaré, and Lorentz.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item fade-element" data-category="wartime" tabindex="0" role="button" aria-label="Open photograph: Marie Curie driving a WWI Petite Curie mobile X-ray unit">
+            <img src="images/gallery/mobile-xray-unit-wwi.jpg" alt="Marie Curie at the wheel of a mobile radiological X-ray vehicle during World War I" loading="lazy" width="520" height="380">
+            <figcaption class="gallery-caption">
+              <span class="gallery-year">1914&ndash;1918</span>
+              <strong>WWI Mobile X-Ray Unit ("Petite Curie")</strong>
+              <span>Marie Curie driving a mobile radiography vehicle to front-line hospitals.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         K. LEGACY SECTION
+         ========================================================= -->
+    <section id="legacy" class="section section-navy legacy-section" aria-labelledby="legacy-title">
+      <div class="container">
+        <header class="section-header section-header-light fade-element">
+          <span class="section-kicker">Chapter IX &middot; Enduring Impact</span>
+          <h2 id="legacy-title" class="section-title">A Legacy Beyond the Elements</h2>
+          <p class="section-lead">Nearly a century after her passing, Marie Curie's discoveries, ethical commitment to open science, and personal example continue to shape civilization.</p>
+        </header>
+
+        <div class="legacy-grid">
+          <article class="legacy-pillar fade-element">
+            <h3>Modern Physics &amp; Chemistry</h3>
+            <p>By proving that radiation is an intrinsic atomic property and isolating polonium and radium, Curie opened the subatomic world—enabling nuclear physics, isotope chemistry, radiometric dating, and particle research.</p>
+          </article>
+
+          <article class="legacy-pillar fade-element">
+            <h3>Medical Science &amp; Oncology</h3>
+            <p>Refusing to patent the radium isolation process so researchers worldwide could share it freely, she catalyzed radiation therapy, nuclear diagnostics, and modern cancer care carried forward by the Institut Curie.</p>
+          </article>
+
+          <article class="legacy-pillar fade-element">
+            <h3>Women in STEM</h3>
+            <p>From the clandestine Flying University to her Sorbonne professorship and mentorship of female researchers, Curie proved that scientific genius knows no gender barrier.</p>
+          </article>
+
+          <article class="legacy-pillar fade-element">
+            <h3>Global Institutions &amp; Recognition</h3>
+            <p>She founded the Radium Institutes of Paris and Warsaw, inspired the naming of element 96 (Curium) and the unit of radioactivity (the curie), and in 1995 became the first woman entombed in the Paris Panthéon on her own merits.</p>
+          </article>
+        </div>
+
+        <blockquote class="legacy-quote fade-element">
+          <p>&ldquo;Nothing in life is to be feared, it is only to be understood.&rdquo;</p>
+          <footer>
+            &mdash; <cite>Marie Skłodowska Curie</cite>
+            <span class="quote-note">Widely attributed to Marie Curie (as quoted in historical biographies and reflections on scientific inquiry).</span>
+          </footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         L. REFERENCES AND SOURCES
+         ========================================================= -->
+    <section id="references" class="section section-white" aria-labelledby="references-title">
+      <div class="container">
+        <header class="section-header fade-element">
+          <span class="section-kicker">Chapter X &middot; Verification &amp; Archival Credits</span>
+          <h2 id="references-title" class="section-title">References, Historical Sources &amp; Image Credits</h2>
+          <p class="section-lead">All biographical dates, scientific milestones, Nobel citations, and historical images presented on this platform are grounded in primary archives and recognized institutions.</p>
+        </header>
+
+        <div class="references-columns">
+          <div class="ref-group fade-element">
+            <h3><i class="fa-solid fa-building-columns" aria-hidden="true"></i> Primary Archives &amp; Encyclopedias</h3>
+            <ul class="ref-list">
+              <li>
+                <strong>NobelPrize.org (1903 Physics):</strong>
+                <a href="https://www.nobelprize.org/prizes/physics/1903/marie-curie/facts/" target="_blank" rel="noopener noreferrer">Marie Curie &ndash; Facts (The Nobel Prize in Physics 1903)</a>
+              </li>
+              <li>
+                <strong>NobelPrize.org (1911 Chemistry):</strong>
+                <a href="https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/facts/" target="_blank" rel="noopener noreferrer">Marie Curie &ndash; Facts (The Nobel Prize in Chemistry 1911)</a>
+              </li>
+              <li>
+                <strong>Encyclopaedia Britannica:</strong>
+                <a href="https://www.britannica.com/biography/Marie-Curie" target="_blank" rel="noopener noreferrer">Marie Curie | Biography, Nobel Prize, Accomplishments &amp; Facts</a>
+              </li>
+              <li>
+                <strong>Musée Curie (Paris, France):</strong>
+                <a href="https://musee.curie.fr/" target="_blank" rel="noopener noreferrer">Musée Curie &ndash; Institut Curie Historical Museum &amp; Archives</a>
+              </li>
+              <li>
+                <strong>Maria Skłodowska-Curie Museum (Warsaw):</strong>
+                <a href="https://www.mmsc.waw.pl/" target="_blank" rel="noopener noreferrer">Muzeum Marii Skłodowskiej-Curie w Warszawie</a>
+              </li>
+              <li>
+                <strong>National Library of Poland (Biblioteka Narodowa):</strong>
+                <a href="https://www.bn.org.pl/" target="_blank" rel="noopener noreferrer">Biblioteka Narodowa &ndash; Polish Archival Collections</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="ref-group fade-element">
+            <h3><i class="fa-solid fa-camera-retro" aria-hidden="true"></i> Historical Image &amp; Bibliographic Credits</h3>
+            <ul class="ref-list">
+              <li>
+                <strong>Wikimedia Commons Archive:</strong>
+                <a href="https://commons.wikimedia.org/wiki/Category:Marie_Curie" target="_blank" rel="noopener noreferrer">Category: Marie Curie (Public Domain Photographs)</a> &mdash; including <em>Maria_Sklodowska_16_years_old.jpg</em>, <em>Marie_Curie_1903.jpg</em>, <em>Pierre_and_Marie_Curie.jpg</em>, <em>Marie_Curie_in_her_laboratory.jpg</em>, <em>Laboratoire_de_Marie_Curie.jpg</em>, <em>Marie_Curie_(Nobel-Chem).jpg</em>, <em>1911_Solvay_conference.jpg</em>, <em>Marie_Curie_-_Mobile_X-Ray-Unit.jpg</em>, and <em>Marie_Curie_c._1920s.jpg</em>.
+              </li>
+              <li>
+                <strong>Wikisource / BnF Gallica:</strong>
+                <a href="https://fr.wikisource.org/wiki/Recherches_sur_les_substances_radioactives" target="_blank" rel="noopener noreferrer">Recherches sur les substances radioactives (1903/1904 Gauthier-Villars text)</a>
+              </li>
+              <li>
+                <strong>Open Library (Internet Archive):</strong>
+                <a href="https://openlibrary.org/isbn/9780306810381" target="_blank" rel="noopener noreferrer">Madame Curie by Ève Curie (ISBN 978-0306810381)</a> &middot;
+                <a href="https://openlibrary.org/isbn/9780393327488" target="_blank" rel="noopener noreferrer">Obsessive Genius by Barbara Goldsmith (ISBN 978-0393327488)</a> &middot;
+                <a href="https://openlibrary.org/isbn/9780061351327" target="_blank" rel="noopener noreferrer">Radioactive by Lauren Redniss (ISBN 978-0061351327)</a>
+              </li>
+              <li>
+                <strong>Publisher Catalogs:</strong>
+                <a href="https://wwnorton.com/" target="_blank" rel="noopener noreferrer">W. W. Norton &amp; Company</a> &middot;
+                <a href="https://www.harpercollins.com/" target="_blank" rel="noopener noreferrer">HarperCollins Publishers</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         M. WEBSITE SITEMAP
+         ========================================================= -->
+    <section id="sitemap" class="section section-sitemap" aria-labelledby="sitemap-title">
+      <div class="container">
+        <header class="sitemap-header fade-element">
+          <span class="section-kicker">Complete Navigation Index</span>
+          <h2 id="sitemap-title">Website Sitemap</h2>
+        </header>
+
+        <nav class="sitemap-grid fade-element" aria-label="Website Sitemap">
+          <div class="sitemap-col">
+            <h3>Overview</h3>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li>
+                <a href="#biography">Biography</a>
+                <ul class="sitemap-sublist">
+                  <li><a href="#personal-details">Personal Details</a></li>
+                  <li><a href="#early-life">Early Life</a></li>
+                  <li><a href="#education">Education</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <div class="sitemap-col">
+            <h3>Career &amp; Struggles</h3>
+            <ul>
+              <li>
+                <a href="#career">Career</a>
+                <ul class="sitemap-sublist">
+                  <li><a href="#career">Scientific Journey</a></li>
+                  <li><a href="#challenges">Challenges</a></li>
+                  <li><a href="#career-timeline">Career Timeline</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <div class="sitemap-col">
+            <h3>Scientific Inquiry</h3>
+            <ul>
+              <li>
+                <a href="#research">Research</a>
+                <ul class="sitemap-sublist">
+                  <li><a href="#radioactivity">Radioactivity</a></li>
+                  <li><a href="#polonium">Polonium</a></li>
+                  <li><a href="#radium">Radium</a></li>
+                  <li><a href="#nobel-research">Nobel Research</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <div class="sitemap-col">
+            <h3>Archive &amp; Legacy</h3>
+            <ul>
+              <li><a href="#awards">Awards and Achievements</a></li>
+              <li><a href="#publications">Selected Publications</a></li>
+              <li><a href="#books">Books About Marie Curie</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+              <li><a href="#legacy">Legacy</a></li>
+              <li><a href="#references">References</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Marie Curie &mdash; Beyond the Elements</strong>
+        <span>A Life That Changed the World of Science</span>
+      </div>
+      <p class="footer-note">Educational &amp; historical digital biography. All historical photographs are public domain works credited to Wikimedia Commons and institutional archives.</p>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       FLOATING SCROLL-TO-TOP BUTTON
+       ========================================================= -->
+  <button
+    type="button"
+    id="scroll-top-btn"
+    class="scroll-top-btn"
+    aria-label="Scroll back to top"
+    title="Back to top"
+  >
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- =========================================================
+       LIVE SCROLLING INFORMATION TICKER (FIXED BOTTOM)
+       ========================================================= -->
+  <aside class="info-ticker" aria-label="Live date, time, and geographical location ticker">
+    <div class="ticker-badge">
+      <span class="ticker-dot" aria-hidden="true"></span>
+      <span>LIVE</span>
+    </div>
+    <div class="ticker-viewport">
+      <div class="ticker-track" id="ticker-track">
+        <span class="ticker-item"><i class="fa-regular fa-calendar" aria-hidden="true"></i> <span data-ticker-date>Loading date...</span></span>
+        <span class="ticker-sep" aria-hidden="true">&bull;</span>
+        <span class="ticker-item"><i class="fa-regular fa-clock" aria-hidden="true"></i> <span data-ticker-time>Loading time...</span></span>
+        <span class="ticker-sep" aria-hidden="true">&bull;</span>
+        <span class="ticker-item"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> <span data-ticker-location>Checking location...</span></span>
+        <span class="ticker-sep" aria-hidden="true">&bull;</span>
+        <span class="ticker-item">Marie Curie (1867&ndash;1934) &mdash; Nobel Prize in Physics (1903) &amp; Nobel Prize in Chemistry (1911)</span>
+        <span class="ticker-sep" aria-hidden="true">&bull;</span>
+        <!-- Duplicated sequence for seamless continuous loop -->
+        <span class="ticker-item" aria-hidden="true"><i class="fa-regular fa-calendar"></i> <span data-ticker-date>Loading date...</span></span>
+        <span class="ticker-sep" aria-hidden="true">&bull;</span>
+        <span class="ticker-item" aria-hidden="true"><i class="fa-regular fa-clock"></i> <span data-ticker-time>Loading time...</span></span>
+        <span class="ticker-sep" aria-hidden="true">&bull;</span>
+        <span class="ticker-item" aria-hidden="true"><i class="fa-solid fa-location-dot"></i> <span data-ticker-location>Checking location...</span></span>
+        <span class="ticker-sep" aria-hidden="true">&bull;</span>
+        <span class="ticker-item" aria-hidden="true">Marie Curie (1867&ndash;1934) &mdash; Nobel Prize in Physics (1903) &amp; Nobel Prize in Chemistry (1911)</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- =========================================================
+       GALLERY LIGHTBOX MODAL
+       ========================================================= -->
+  <div
+    id="lightbox-modal"
+    class="lightbox-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+    hidden
+  >
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close gallery viewer">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+
+      <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous image">
+        <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+      </button>
+
+      <figure class="lightbox-figure">
+        <img id="lightbox-img" src="" alt="">
+        <figcaption class="lightbox-caption">
+          <div class="lightbox-meta">
+            <span id="lightbox-year" class="lightbox-year"></span>
+            <span id="lightbox-counter" class="lightbox-counter"></span>
+          </div>
+          <h3 id="lightbox-title"></h3>
+          <p id="lightbox-desc"></p>
+          <p id="lightbox-credit" class="lightbox-credit"></p>
+        </figcaption>
+      </figure>
+
+      <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next image">
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       PUBLICATION & BOOK DETAILS MODAL
+       ========================================================= -->
+  <div
+    id="detail-modal"
+    class="detail-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="detail-modal-title"
+    hidden
+  >
+    <div class="detail-backdrop" data-detail-close></div>
+    <div class="detail-dialog">
+      <button type="button" class="detail-close" id="detail-close" aria-label="Close details dialog">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+      <div class="detail-content">
+        <span class="detail-badge" id="detail-badge"></span>
+        <h3 id="detail-modal-title"></h3>
+        <p class="detail-subtitle" id="detail-modal-subtitle"></p>
+        <div class="detail-meta-grid" id="detail-meta-grid"></div>
+        <div class="detail-body" id="detail-modal-body"></div>
+        <div class="detail-links" id="detail-modal-links"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Chart.js for Interactive Career Milestone Graph -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js" crossorigin="anonymous"></script>
+
+  <!-- Modular ES6+ Scripts (deferred for clean execution) -->
+  <script src="js/visitor-counter.js" defer></script>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/timeline.js" defer></script>
+  <script src="js/gallery.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+/* ==========================================================================
+   Marie Curie — Beyond the Elements
+   Responsive Breakpoints (Laptop, Tablet, Smartphone)
+   ========================================================================== */
+
+@media (max-width: 1120px) {
+  .nav-link {
+    padding: 8px 8px;
+    font-size: 0.82rem;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Tablet & Small Laptop Navigation Collapse */
+@media (max-width: 980px) {
+  .nav-toggle {
+    display: flex;
+  }
+
+  .nav-toggle[aria-expanded="true"] .hamburger-line:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .nav-toggle[aria-expanded="true"] .hamburger-line:nth-child(2) {
+    opacity: 0;
+  }
+
+  .nav-toggle[aria-expanded="true"] .hamburger-line:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  .primary-nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #0B1420;
+    border-bottom: 2px solid var(--color-gold);
+    padding: 16px 24px 22px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    box-shadow: 0 18px 36px rgba(0, 0, 0, 0.35);
+  }
+
+  .primary-nav.is-open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    width: 100%;
+  }
+
+  .nav-link {
+    padding: 11px 10px;
+    border-bottom: 1px solid rgba(245, 240, 231, 0.08);
+    font-size: 0.95rem;
+  }
+
+  .nav-link::after {
+    display: none;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .hero-portrait-frame {
+    max-width: 440px;
+    margin: 0 auto;
+  }
+
+  .editorial-two-col {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .struggles-grid,
+  .research-pillars,
+  .awards-grid,
+  .publications-grid,
+  .books-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .research-feature-grid,
+  .chart-layout,
+  .nobel-dual-grid,
+  .references-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .sitemap-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Smartphone Layout */
+@media (max-width: 640px) {
+  .section {
+    padding: 62px 0;
+  }
+
+  .container {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .brand-subtitle,
+  .visitor-label {
+    display: none;
+  }
+
+  .visitor-badge {
+    padding: 4px 8px;
+    font-size: 0.75rem;
+  }
+
+  .hero-section {
+    padding: 44px 0 58px;
+  }
+
+  .hero-highlights {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .struggles-grid,
+  .research-pillars,
+  .awards-grid,
+  .publications-grid,
+  .books-grid,
+  .lab-photo-pair,
+  .legacy-grid,
+  .gallery-grid,
+  .sitemap-grid,
+  .detail-meta-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .vertical-timeline {
+    padding-left: 26px;
+  }
+
+  .timeline-marker {
+    left: -35px;
+  }
+
+  .timeline-card,
+  .career-chart-panel,
+  .nobel-research-box,
+  .legacy-quote,
+  .detail-dialog {
+    padding: 20px;
+  }
+
+  .lightbox-dialog {
+    padding: 48px 16px 20px;
+  }
+
+  .lightbox-prev {
+    left: 10px;
+    top: 28%;
+  }
+
+  .lightbox-next {
+    right: 10px;
+    top: 28%;
+  }
+
+  .scroll-top-btn {
+    right: 14px;
+    bottom: 52px;
+    width: 40px;
+    height: 40px;
+  }
+}

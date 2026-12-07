@@ -1,0 +1,89 @@
+/* ==========================================================================
+   Marie Curie — Beyond the Elements
+   Animations, Fade-In/Out Transitions & Motion Preferences
+   ========================================================================== */
+
+/* Progressive Enhancement: content remains visible without JS */
+.no-js .fade-element {
+  opacity: 1;
+  transform: none;
+}
+
+.js .fade-element {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.js .fade-element.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Gallery Filtering Fade Animation */
+.gallery-item {
+  transition: opacity 0.32s ease, transform 0.32s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+.gallery-item.is-filtering-out {
+  opacity: 0;
+  transform: scale(0.96);
+}
+
+/* Navigation Menu Fade Transitions */
+.primary-nav {
+  transition: opacity 0.28s ease, visibility 0.28s ease, transform 0.28s ease;
+}
+
+/* Live Ticker Continuous Scroll */
+@keyframes tickerScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes pulseDot {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.4;
+    transform: scale(0.8);
+  }
+}
+
+/* Respect Reduced Motion Accessibility Settings */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .js .fade-element {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .ticker-track {
+    animation: none;
+  }
+
+  .ticker-dot {
+    animation: none;
+  }
+
+  .btn,
+  .gallery-item,
+  .award-card,
+  .publication-card,
+  .book-card,
+  .struggle-card {
+    transition: none;
+  }
+}
